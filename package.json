@@ -1,0 +1,17 @@
+{
+  "name": "languages-tooling",
+  "private": true,
+  "description": "Local dev tooling for the LANGUAGES learning workspace.",
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "solc": "^0.8.30",
+    "typescript": "^5.9.2",
+    "tsx": "^4.20.5"
+  },
+  "scripts": {
+    "fmt": "prettier -w .",
+    "fmt:check": "prettier -c .",
+    "solc:version": "solcjs --version",
+    "ts:version": "tsc -v"
+  }
+}

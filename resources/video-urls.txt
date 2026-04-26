@@ -1,0 +1,6 @@
+# Language tutorial URLs (label<TAB>youtube link)
+C++	https://www.youtube.com/watch?v=vLnPwxZdW4Y
+Go	https://www.youtube.com/watch?v=YS4e4q9oBaU
+Python	https://www.youtube.com/watch?v=rfscVS0vtbw
+Rust	https://www.youtube.com/watch?v=ygL_xcavzQ4
+TypeScript	https://www.youtube.com/watch?v=BwuLxPH8IDs
